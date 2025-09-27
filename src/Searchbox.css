@@ -1,0 +1,45 @@
+.searchbox {
+    text-align: center;
+    margin-bottom: 30px; /* increase spacing below search bar */
+    z-index: 2; /* keeps it above background */
+    color: white;
+}
+
+/* Optional: style the error text better */
+.searchbox p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* TextField customization */
+.MuiTextField-root {
+  width: 280px;
+  border-radius: 8px !important;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 8px !important;
+  transition: all 0.3s ease;
+}
+
+.MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #3498db !important;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.4) !important;
+}
+
+/* Button customization */
+.MuiButton-root {
+  background-color: #3498db !important;
+  font-weight: bold !important;
+  padding: 10px 25px !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.MuiButton-root:hover {
+  background-color: #2980b9 !important;
+  transform: scale(1.05);
+}
